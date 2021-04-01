@@ -1,5 +1,5 @@
-# Help documentation
-here you will find all the documentation on help in English!
+# Help command
+Display information to guide the user
 
 # Arguments:
 ## --add_point
